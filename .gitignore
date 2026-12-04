@@ -1,0 +1,17 @@
+# Local reports and OS diagnostics
+*.log
+*.stdout.txt
+*.stderr.txt
+Reports/
+Relatorio-Recursos-Windows-*/
+before.csv
+after.csv
+pending.csv
+attempts.csv
+summary.txt
+
+# Local configuration and editor files
+.env
+.env.*
+.vscode/
+*.tmp
