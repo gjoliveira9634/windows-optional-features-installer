@@ -185,3 +185,5 @@ try {
     $env:WOFI_TRACE = $oldTrace
 }
 Write-Host "$($cases.Count) scenarios passed. No real Windows servicing was performed. Test reports: $root"
+# The final child process is a negative test; do not leak its expected exit code to CI.
+exit 0
